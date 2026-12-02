@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gasa Brothers | Petroleum and dangerous goods transport, Durban</title>
+  <meta name="description" content="Gasa Brothers is a Durban transport business moving petroleum products and dangerous goods with experienced drivers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#home" class="logo">Gasa Brothers</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#services">What we carry</a>
+      <a href="#truck">Our truck</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#quote">Request a Quote</a>
+      <a href="#careers">Careers</a>
+      <a href="#contact" class="nav-contact">Contact us</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="slides">
+        <img class="slide active" src="images/truck-background.jpeg" alt="">
+        <img class="slide" src="images/tanker-truck.jpeg" alt="">
+        <img class="slide" src="images/truck.jpeg" alt="">
+      </div>
+      <div class="hero-text">
+        <h1>Petroleum products and dangerous goods, moved by drivers who know the job.</h1>
+        <p>Gasa Brothers is a Durban transport business working with established fuel and transport companies.</p>
+        <div class="hero-actions">
+          <a class="btn btn-white" href="tel:0798903424">Call 0798903424</a>
+          <a class="btn btn-line" href="#services">See what we carry</a>
+        </div>
+      </div>
+      <div class="dots" role="group" aria-label="images/WhatsApp Image 2026-12-02 at 18.38.41.jpeg"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <h2>Transport you can depend on</h2>
+          <p>Gasa Brothers delivers for established companies, including Engen, Unitrans and Tanker Services.</p>
+          <p>Our drivers are experienced, and we take care over every load we collect and every delivery we make.</p>
+          <p>If you need a reliable truck for fuel or other dangerous goods, talk to us.</p>
+        </div>
+        <img class="about-photo" src="images/truck.jpeg" alt="The Gasa Brothers truck">
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <h2>What we carry</h2>
+        <div class="service">
+          <h3>Petroleum products</h3>
+          <p>Deliveries of petroleum products, helping keep essential fuel supplies moving.</p>
+        </div>
+        <div class="service">
+          <h3>Dangerous goods</h3>
+          <p>Transport of dangerous goods by experienced drivers who handle them responsibly.</p>
+        </div>
+        <div class="service">
+          <h3>Commercial deliveries</h3>
+          <p>Dependable goods movement for businesses that need a delivery to arrive when promised.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="truck" id="truck">
+      <div class="wrap">
+        <h2>Our truck</h2>
+        <p>Our truck is an essential part of the service we provide. We focus on responsible transport and dependable delivery for our clients.</p>
+        <a class="btn btn-white" href="https://wa.me/27798903424?text=Hello%20Philani%20Trans%2C%20I%20would%20like%20to%20ask%20about%20a%20delivery." target="_blank" rel="noopener">Ask about a delivery</a>
+      </div>
+    </section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <h2>Our fleet in action</h2>
+    <p>Take a look at our trucks and transport operations.</p>
+
+    <div class="gallery-grid">
+      <img src="images/truck-background.jpeg"
+           alt="Gasa Brothers transport truck">
+
+      <img src="images/tanker-truck.jpeg"
+           alt="Gasa Brothers tanker truck">
+
+      <img src="images/truck.jpeg"
+           alt="Gasa Brothers truck">
+
+<img src="images/truck-4.jpeg"
+     alt="Gasa Brothers transport fleet">
+
+<img src="images/truck-5.jpeg"
+     alt="Gasa Brothers tanker operations">
+
+<img src="images/truck-6.jpeg"
+     alt="Gasa Brothers delivery truck">
+
+    </div>
+  </div>
+</section>
+
+<!-- QUOTATION SECTION -->
+<section class="quote-section" id="quote">
+    <div class="wrap">
+
+        <div class="quote-heading">
+            <span>LET'S WORK TOGETHER</span>
+            <h2>Request a Transport Quote</h2>
+            <p>
+                Tell us what you need transported and
+                where it needs to go. Our team will
+                review your enquiry.
+            </p>
+        </div>
+
+        <form id="quoteForm">
+
+            <div class="form-group">
+                <label for="customerName">Full Name *</label>
+                <input type="text" id="customerName"
+                       placeholder="Your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customerPhone">Contact Number *</label>
+                <input type="tel" id="customerPhone"
+                       placeholder="Your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customerEmail">Email Address</label>
+                <input type="email" id="customerEmail"
+                       placeholder="Your email address">
+            </div>
+
+            <div class="form-group">
+                <label for="loadType">Type of Goods *</label>
+                <select id="loadType" required>
+                    <option value="">Select goods type</option>
+                    <option value="Petroleum products">Petroleum products</option>
+                    <option value="Other dangerous goods">Other dangerous goods</option>
+                    <option value="Other cargo">Other cargo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="collection">Collection Location *</label>
+                <input type="text" id="collection"
+                       placeholder="Collection address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="destination">Delivery Destination *</label>
+                <input type="text" id="destination"
+                       placeholder="Delivery address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="details">Additional Information</label>
+                <textarea id="details"
+                          placeholder="Tell us more about your transport requirements"></textarea>
+            </div>
+
+            <p class="quote-disclaimer">
+                All enquiries are subject to vehicle availability,
+                operational capacity and acceptance of the cargo.
+            </p>
+
+            <button type="submit">Send Quote Enquiry</button>
+
+        </form>
+    </div>
+</section>
+
+<!-- CAREERS SECTION -->
+<section class="careers" id="careers">
+    <div class="wrap">
+
+        <div class="careers-heading">
+            <span class="section-tag">JOIN OUR TEAM</span>
+            <h2>Careers at Gasa Brothers</h2>
+            <p>
+                Build your career on the road.
+                We value responsible, experienced and
+                safety-conscious drivers.
+            </p>
+        </div>
+
+        <div class="careers-content">
+
+            <div class="careers-info">
+                <h3>Drive with us</h3>
+                <p>
+                    Our drivers play an important role in
+                    delivering goods safely and reliably.
+                    We welcome individuals who take pride
+                    in their work and understand the
+                    responsibility of road transport.
+                </p>
+
+                <h3>General Driver Requirements</h3>
+
+                <ul>
+                    <li>Valid driving licence for the relevant vehicle.</li>
+                    <li>Appropriate Professional Driving Permit (PrDP).</li>
+                    <li>Dangerous goods training where applicable.</li>
+                    <li>Valid medical fitness certification.</li>
+                    <li>Relevant heavy vehicle or tanker experience.</li>
+                    <li>Commitment to road safety.</li>
+                </ul>
+            </div>
+
+            <div class="vacancy-card">
+                <h3>Driver Vacancies</h3>
+
+                <p>
+                    Employment opportunities will be
+                    advertised here when positions become
+                    available.
+                </p>
+
+                <div class="vacancy-status">
+                    Recruitment information
+                    <strong>Updated when vacancies open</strong>
+                </div>
+
+                <p class="vacancy-note">
+                    Applicants should follow the
+                    application instructions provided
+                    in each vacancy announcement.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="draft-notice">
+            Proposed recruitment information –
+            subject to management approval.
+        </p>
+
+    </div>
+</section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Contact us</h2>
+        <p class="contact-intro">Tell us what you need moved and where it is going.</p>
+        <div class="contact-grid">
+          <div>
+            <h3>Phone</h3>
+            <p><a href="tel:0798903424">0798903424</a></p>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:philanigasa@gmail.com">philanigasa@gmail.com</a></p>
+          </div>
+          <div>
+            <h3>Address</h3>
+            <p>
+131 WOODRIDGE ESTATE, 176 BLAMEY ROAD, WOODLANDS, KWA-ZULU NATAL, 4004</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2011</span> Gasa Brothers</p>
+  </footer>
+
+  <a class="whatsapp-button" href="https://wa.me/277903424?text=Hello%20Philani%20Trans%2C%20I%20would%20like%20to%20enquire%20about%20your%20transport%20services." target="_blank" rel="noopener" aria-label="Chat with Philani Trans on WhatsApp">WhatsApp</a>
+
+</body>
+</html>
