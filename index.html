@@ -4,22 +4,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gasa Brothers | Petroleum and dangerous goods transport, Durban</title>
+  <title>Gasa Brothers, established in 2011, provides petroleum product and dangerous goods transport from Durban.</title>
+  <link rel="icon" href="images/logo.png">
   <meta name="description" content="Gasa Brothers is a Durban transport business moving petroleum products and dangerous goods with experienced drivers.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
 
   <header class="site-header">
-    <a href="#home" class="logo">Gasa Brothers</a>
+   <a href="#home" class="logo"><img src="images/logo.jpeg" alt="Gasa Brothers"></a>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
     <nav class="nav">
       <a href="#about">About</a>
-      <a href="#services">What we carry</a>
+      <a href="#services">Services</a>
       <a href="#truck">Our truck</a>
       <a href="#gallery">Gallery</a>
       <a href="#quote">Request a Quote</a>
@@ -37,10 +38,10 @@
         <img class="slide" src="images/truck.jpeg" alt="">
       </div>
       <div class="hero-text">
-        <h1>Petroleum products and dangerous goods, moved by drivers who know the job.</h1>
+        <h1>Gasa Brothers Trans, drivers who are knowledgeable and experienced in this field.</h1>
         <p>Gasa Brothers is a Durban transport business working with established fuel and transport companies.</p>
         <div class="hero-actions">
-          <a class="btn btn-white" href="tel:0798903424">Call 0798903424</a>
+          <a class="btn btn-white" href="tel:0829782607">Call 0829782607</a>
           <a class="btn btn-line" href="#services">See what we carry</a>
         </div>
       </div>
@@ -51,8 +52,8 @@
       <div class="wrap about-grid">
         <div>
           <h2>Transport you can depend on</h2>
-          <p>Gasa Brothers delivers for established companies, including Engen, Unitrans and Tanker Services.</p>
-          <p>Our drivers are experienced, and we take care over every load we collect and every delivery we make.</p>
+          <p>Gasa Brothers has provideed road transport services to established companies, including Engen, Unitrans and Tanker Services.</p>
+          <p>Our experienced drivers handle every load with care, from collection to delivery.</p>
           <p>If you need a reliable truck for fuel or other dangerous goods, talk to us.</p>
         </div>
         <img class="about-photo" src="images/truck.jpeg" alt="The Gasa Brothers truck">
@@ -61,18 +62,18 @@
 
     <section class="services" id="services">
       <div class="wrap">
-        <h2>What we carry</h2>
+        <h2>Our services</h2>
         <div class="service">
-          <h3>Petroleum products</h3>
-          <p>Deliveries of petroleum products, helping keep essential fuel supplies moving.</p>
+          <h3>Petroleum product transport</h3>
+          <p>Road transport of petroleum products, supporting the supply of essential fuel.</p>
         </div>
         <div class="service">
-          <h3>Dangerous goods</h3>
-          <p>Transport of dangerous goods by experienced drivers who handle them responsibly.</p>
+          <h3>Dangerous goods transport</h3>
+          <p>Transport of dangerous goods by experienced drivers, with an emphasis on responsible handling.</p>
         </div>
         <div class="service">
           <h3>Commercial deliveries</h3>
-          <p>Dependable goods movement for businesses that need a delivery to arrive when promised.</p>
+          <p>Dependable delivery of goods for businesses that require a reliable service.</p>
         </div>
       </div>
     </section>
@@ -80,8 +81,8 @@
     <section class="truck" id="truck">
       <div class="wrap">
         <h2>Our truck</h2>
-        <p>Our truck is an essential part of the service we provide. We focus on responsible transport and dependable delivery for our clients.</p>
-        <a class="btn btn-white" href="https://wa.me/27798903424?text=Hello%20Philani%20Trans%2C%20I%20would%20like%20to%20ask%20about%20a%20delivery." target="_blank" rel="noopener">Ask about a delivery</a>
+        <p>Our vehicle is central to the service we provide. We are committed to responsible transport and dependable delivery for every client.</p>
+        <a class="btn btn-white" href="https://wa.me/27829782607?text=Hello%20Gasa%20Brothers%2C%20I%20would%20like%20to%20enquire%20about%20a%20delivery." target="_blank" rel="noopener">Enquire about a delivery</a>
       </div>
     </section>
 
@@ -114,74 +115,73 @@
 </section>
 
 <!-- QUOTATION SECTION -->
-<section class="quote-section" id="quote">
-    <div class="wrap">
+    <section class="quote" id="quote">
+      <div class="wrap">
+        <h2>Request a quote</h2>
+        <p class="quote-intro">Tell us what you need moved. Choose each address from the suggestions so we get the exact location. Your enquiry opens in WhatsApp, ready to send.</p>
 
-        <div class="quote-heading">
-            <span>LET'S WORK TOGETHER</span>
-            <h2>Request a Transport Quote</h2>
-            <p>
-                Tell us what you need transported and
-                where it needs to go. Our team will
-                review your enquiry.
-            </p>
-        </div>
+        <form id="quote-form" class="quote-form" novalidate>
+          <div class="field">
+            <label for="q-name">Your name</label>
+            <input id="q-name" type="text" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="q-phone">Phone number</label>
+            <input id="q-phone" type="tel" autocomplete="tel">
+          </div>
 
-        <form id="quoteForm">
-
-            <div class="form-group">
-                <label for="customerName">Full Name *</label>
-                <input type="text" id="customerName"
-                       placeholder="Your full name" required>
+          <div class="field wide">
+            <label for="q-pickup">Pick-up location</label>
+            <div class="input-wrap">
+              <input id="q-pickup" type="text" autocomplete="off" placeholder="Start typing an address" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-pickup-list">
+              <ul id="q-pickup-list" class="suggestions" role="listbox" hidden></ul>
             </div>
+            <p class="field-status" id="q-pickup-status"></p>
+            <label class="manual"><input type="checkbox" id="q-pickup-manual"> I can't find my address, I'll type it in</label>
+          </div>
 
-            <div class="form-group">
-                <label for="customerPhone">Contact Number *</label>
-                <input type="tel" id="customerPhone"
-                       placeholder="Your phone number" required>
+          <div class="field wide">
+            <label for="q-dropoff">Drop-off location</label>
+            <div class="input-wrap">
+              <input id="q-dropoff" type="text" autocomplete="off" placeholder="Start typing an address" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-dropoff-list">
+              <ul id="q-dropoff-list" class="suggestions" role="listbox" hidden></ul>
             </div>
+            <p class="field-status" id="q-dropoff-status"></p>
+            <label class="manual"><input type="checkbox" id="q-dropoff-manual"> I can't find my address, I'll type it in</label>
+          </div>
 
-            <div class="form-group">
-                <label for="customerEmail">Email Address</label>
-                <input type="email" id="customerEmail"
-                       placeholder="Your email address">
-            </div>
+          <div class="field">
+            <label for="q-load">What are we moving?</label>
+            <select id="q-load">
+              <option value="">Choose one</option>
+              <option>Petroleum products</option>
+              <option>Dangerous goods</option>
+              <option>Commercial delivery</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="q-date">Preferred date (optional)</label>
+            <input id="q-date" type="date">
+          </div>
 
-            <div class="form-group">
-                <label for="loadType">Type of Goods *</label>
-                <select id="loadType" required>
-                    <option value="">Select goods type</option>
-                    <option value="Petroleum products">Petroleum products</option>
-                    <option value="Other dangerous goods">Other dangerous goods</option>
-                    <option value="Other cargo">Other cargo</option>
-                </select>
-            </div>
+          <div class="field wide">
+            <label for="q-notes">Extra details (optional)</label>
+            <textarea id="q-notes" rows="3"></textarea>
+          </div>
 
-            <div class="form-group">
-                <label for="collection">Collection Location *</label>
-                <input type="text" id="collection"
-                       placeholder="Collection address" required>
-            </div>
-
-            <div class="form-group">
-                <label for="destination">Delivery Destination *</label>
-                <input type="text" id="destination"
-                       placeholder="Delivery address" required>
-            </div>
-
-            <div class="form-group">
-                <label for="details">Additional Information</label>
-                <textarea id="details"
-                          placeholder="Tell us more about your transport requirements"></textarea>
-            </div>
-
+          <p class="form-error" id="q-error" role="alert"></p>
+          <button type="submit" class="btn btn-blue">Send enquiry on WhatsApp</button>
+          <p class="osm-note">Address suggestions use <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> data.</p>
+        </form>
+      </div>
+    </section>
             <p class="quote-disclaimer">
                 All enquiries are subject to vehicle availability,
                 operational capacity and acceptance of the cargo.
             </p>
 
-            <button type="submit">Send Quote Enquiry</button>
-
+            
         </form>
     </div>
 </section>
@@ -215,9 +215,9 @@
                 <h3>General Driver Requirements</h3>
 
                 <ul>
-                    <li>Valid driving licence for the relevant vehicle.</li>
+                    <li>Valid Code 14 driving licence.</li>
                     <li>Appropriate Professional Driving Permit (PrDP).</li>
-                    <li>Dangerous goods training where applicable.</li>
+                    <li>Dangerous goods training.</li>
                     <li>Valid medical fitness certification.</li>
                     <li>Relevant heavy vehicle or tanker experience.</li>
                     <li>Commitment to road safety.</li>
@@ -262,11 +262,11 @@
         <div class="contact-grid">
           <div>
             <h3>Phone</h3>
-            <p><a href="tel:0798903424">0798903424</a></p>
+            <p><a href="tel:">0829782607</a></p>
           </div>
           <div>
             <h3>Email</h3>
-            <p><a href="mailto:philanigasa@gmail.com">philanigasa@gmail.com</a></p>
+            <p><a href="chris@gasabrotherstrans.co.za">chris@gasabrotherstrans.co.za</a></p>
           </div>
           <div>
             <h3>Address</h3>
@@ -280,10 +280,10 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year">2011</span> Gasa Brothers</p>
+   <p>&copy; <span id="year">2026</span> Gasa Brothers. Established 2011.</p>
   </footer>
 
-  <a class="whatsapp-button" href="https://wa.me/277903424?text=Hello%20Philani%20Trans%2C%20I%20would%20like%20to%20enquire%20about%20your%20transport%20services." target="_blank" rel="noopener" aria-label="Chat with Philani Trans on WhatsApp">WhatsApp</a>
+  <a class="whatsapp-button" href="https://wa.me/27829782607?text=Hello%20Gasa%20Brotherss%2C%20I%20would%20like%20to%20enquire%20about%20your%20transport%20services." target="_blank" rel="noopener" aria-label="Chat with Philani Trans on WhatsApp">WhatsApp</a>
 
 </body>
 </html>
